@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  
+  
+  
+  
+  <circle cx="40" cy="40" r="36" fill="#1a237e"></circle>
+  <circle cx="40" cy="40" r="30" fill="none" stroke="#29b6f6" stroke-width="2"></circle>
+  
+  
+  <text x="40" y="48" font-family="Montserrat, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1">IB</text>
+  
+  
+  <text x="90" y="30" font-family="Montserrat, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="18" font-weight="800" fill="#1a237e" letter-spacing="0.5">IBERO</text>
+  
+  <text x="90" y="48" font-family="Montserrat, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="10" font-weight="600" fill="#29b6f6" letter-spacing="1.5">MAP SYSTEM</text>
+  
+  <text x="90" y="63" font-family="Montserrat, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="8" font-weight="400" fill="#757575" letter-spacing="0.3">Corporación Universitaria Iberoamericana</text>
+</svg>

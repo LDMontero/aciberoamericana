@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Montserrat', sans-serif; background: #fff; padding: 24px; }
+.grid { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-end; }
+.token { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.bar  { background: #1a237e; border-radius: 2px; width: 32px; }
+.label { font-size: 9px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9e9e9e; }
+.value { font-size: 10px; color: #424242; font-family: monospace; }
+.divider { width: 1px; height: 80px; background: #e0e0e0; margin: 0 4px; }
+.section-label { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9e9e9e; width: 100%; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="section-label">Spacing Scale</div>
+  <div class="token"><div class="bar" style="height:4px"></div><div class="label">space-1</div><div class="value">4px</div></div>
+  <div class="token"><div class="bar" style="height:8px"></div><div class="label">space-2</div><div class="value">8px</div></div>
+  <div class="token"><div class="bar" style="height:12px"></div><div class="label">space-3</div><div class="value">12px</div></div>
+  <div class="token"><div class="bar" style="height:16px"></div><div class="label">space-4</div><div class="value">16px</div></div>
+  <div class="token"><div class="bar" style="height:20px"></div><div class="label">space-5</div><div class="value">20px</div></div>
+  <div class="token"><div class="bar" style="height:24px"></div><div class="label">space-6</div><div class="value">24px</div></div>
+  <div class="token"><div class="bar" style="height:32px"></div><div class="label">space-8</div><div class="value">32px</div></div>
+  <div class="token"><div class="bar" style="height:40px"></div><div class="label">space-10</div><div class="value">40px</div></div>
+  <div class="token"><div class="bar" style="height:48px"></div><div class="label">space-12</div><div class="value">48px</div></div>
+  <div class="token"><div class="bar" style="height:64px"></div><div class="label">space-16</div><div class="value">64px</div></div>
+
+  <div class="section-label">Border Radius</div>
+  <div class="token">
+    <div style="width:40px;height:40px;background:#e8eaf6;border:2px solid #3949ab;border-radius:2px"></div>
+    <div class="label">sm</div><div class="value">2px</div>
+  </div>
+  <div class="token">
+    <div style="width:40px;height:40px;background:#e8eaf6;border:2px solid #3949ab;border-radius:4px"></div>
+    <div class="label">base</div><div class="value">4px</div>
+  </div>
+  <div class="token">
+    <div style="width:40px;height:40px;background:#e8eaf6;border:2px solid #3949ab;border-radius:8px"></div>
+    <div class="label">md</div><div class="value">8px</div>
+  </div>
+  <div class="token">
+    <div style="width:60px;height:28px;background:#e8eaf6;border:2px solid #3949ab;border-radius:9999px"></div>
+    <div class="label">pill</div><div class="value">9999px</div>
+  </div>
+</div>
+</body>
+</html>

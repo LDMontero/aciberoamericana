@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Montserrat', sans-serif; background: #fff; padding: 24px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.section-label { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9e9e9e; margin-bottom: 12px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 0 16px; height: 36px; border-radius: 4px; font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .04em; cursor: pointer; border: none; transition: box-shadow .2s, filter .15s; box-shadow: 0 2px 2px 0 rgba(0,0,0,.14),0 3px 1px -2px rgba(0,0,0,.12),0 1px 5px 0 rgba(0,0,0,.2); }
+.btn:hover { filter: brightness(0.92); box-shadow: 0 4px 5px 0 rgba(0,0,0,.14),0 1px 10px 0 rgba(0,0,0,.12),0 2px 4px -1px rgba(0,0,0,.2); }
+.btn-primary  { background: #1a237e; color: #fff; }
+.btn-accent   { background: #29b6f6; color: #fff; }
+.btn-success  { background: #43a047; color: #fff; }
+.btn-danger   { background: #e53935; color: #fff; }
+.btn-flat     { background: transparent; color: #1a237e; box-shadow: none; font-weight: 600; }
+.btn-flat:hover { background: #e8eaf6; box-shadow: none; filter: none; }
+.btn-outline  { background: transparent; color: #1a237e; border: 2px solid #1a237e; box-shadow: none; }
+.btn-outline:hover { background: #e8eaf6; box-shadow: none; filter: none; }
+.btn-sm { height: 28px; padding: 0 12px; font-size: 11px; }
+.btn-lg { height: 48px; padding: 0 24px; font-size: 15px; }
+.material-icons { font-size: 18px !important; }
+</style>
+</head>
+<body>
+  <div class="section-label">Buttons — Variants</div>
+  <div class="row">
+    <button class="btn btn-primary"><i class="material-icons">save</i> Guardar</button>
+    <button class="btn btn-accent"><i class="material-icons">file_download</i> Generar Excel</button>
+    <button class="btn btn-success"><i class="material-icons">check_circle</i> Completado</button>
+    <button class="btn btn-danger"><i class="material-icons">delete</i> Eliminar</button>
+    <button class="btn btn-flat">Cancelar</button>
+    <button class="btn btn-outline"><i class="material-icons">visibility</i> Ver detalle</button>
+  </div>
+
+  <div class="section-label">Buttons — Sizes</div>
+  <div class="row" style="align-items:center">
+    <button class="btn btn-primary btn-sm">Pequeño</button>
+    <button class="btn btn-primary">Normal</button>
+    <button class="btn btn-primary btn-lg">Grande — Iniciar sesión</button>
+  </div>
+
+  <div class="section-label">Buttons — Icon only</div>
+  <div class="row">
+    <button class="btn btn-primary" style="width:36px;padding:0;justify-content:center"><i class="material-icons">add</i></button>
+    <button class="btn btn-flat" style="width:36px;padding:0;justify-content:center"><i class="material-icons">edit</i></button>
+    <button class="btn btn-flat" style="width:36px;padding:0;justify-content:center"><i class="material-icons">visibility</i></button>
+    <button class="btn btn-danger" style="width:36px;padding:0;justify-content:center"><i class="material-icons">delete</i></button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Montserrat', sans-serif; background: #1a237e; display: flex; align-items: center; padding: 0; height: 64px; }
+.navbar { display: flex; align-items: center; width: 100%; padding: 0 24px; gap: 0; height: 64px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; flex-shrink: 0; }
+.brand-logo {
+  width: 36px; height: 36px; background: #fff; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 800; color: #1a237e; letter-spacing: -.5px;
+  flex-shrink: 0;
+}
+.brand-text { color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .02em; line-height: 1.2; }
+.brand-sub  { color: rgba(255,255,255,.6); font-size: 10px; font-weight: 500; letter-spacing: .04em; }
+.spacer { flex: 1; }
+.nav-items { display: flex; align-items: center; gap: 4px; }
+.nav-item { display: flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 4px; color: rgba(255,255,255,.8); font-size: 13px; font-weight: 500; cursor: pointer; transition: background .15s; text-decoration: none; }
+.nav-item:hover { background: rgba(255,255,255,.1); color: #fff; }
+.nav-item.active { background: rgba(255,255,255,.15); color: #fff; }
+.nav-item .material-icons { font-size: 18px; }
+.user-area { display: flex; align-items: center; gap: 10px; padding-left: 16px; border-left: 1px solid rgba(255,255,255,.2); margin-left: 8px; }
+.user-name { color: #fff; font-size: 13px; font-weight: 600; }
+.user-role { color: rgba(255,255,255,.6); font-size: 10px; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; font-weight: 700; }
+</style>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="#">
+      <div class="brand-logo">IB</div>
+      <div>
+        <div class="brand-text">MAP Ibero</div>
+        <div class="brand-sub">Autoevaluación de Programas</div>
+      </div>
+    </a>
+    <div class="spacer"></div>
+    <div class="nav-items">
+      <a class="nav-item active" href="#"><i class="material-icons">dashboard</i> Inicio</a>
+      <a class="nav-item" href="#"><i class="material-icons">list</i> Programas</a>
+      <a class="nav-item" href="#"><i class="material-icons">bar_chart</i> Reportes</a>
+    </div>
+    <div class="user-area">
+      <div>
+        <div class="user-name">Mónica Torres</div>
+        <div class="user-role">Líder de Aseguramiento</div>
+      </div>
+      <div class="avatar">MT</div>
+    </div>
+  </nav>
+</body>
+</html>

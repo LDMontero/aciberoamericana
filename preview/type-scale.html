@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Montserrat', sans-serif; background: #fff; padding: 24px 28px; }
+.row { display: flex; align-items: baseline; gap: 20px; padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+.row:last-child { border-bottom: none; }
+.meta { width: 160px; flex-shrink: 0; }
+.meta-name { font-size: 11px; font-weight: 600; color: #757575; letter-spacing: .04em; }
+.meta-spec { font-size: 10px; color: #bdbdbd; margin-top: 2px; font-family: monospace; }
+.specimen { flex: 1; color: #212121; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="meta"><div class="meta-name">Display / 48px 700</div><div class="meta-spec">--text-4xl fw-bold</div></div>
+    <div class="specimen" style="font-size:48px;font-weight:700;line-height:1.1;letter-spacing:-.01em">Iberoamericana</div>
+  </div>
+  <div class="row">
+    <div class="meta"><div class="meta-name">H1 / 40px 700</div><div class="meta-spec">--text-3xl fw-bold</div></div>
+    <div class="specimen" style="font-size:40px;font-weight:700;line-height:1.2;letter-spacing:-.01em">Proceso MAP</div>
+  </div>
+  <div class="row">
+    <div class="meta"><div class="meta-name">H2 / 32px 700</div><div class="meta-spec">--text-2xl fw-bold</div></div>
+    <div class="specimen" style="font-size:32px;font-weight:700;line-height:1.25">Factores de Evaluación</div>
+  </div>
+  <div class="row">
+    <div class="meta"><div class="meta-name">H3 / 24px 600</div><div class="meta-spec">--text-xl fw-semibold</div></div>
+    <div class="specimen" style="font-size:24px;font-weight:600;line-height:1.35">Características del Programa</div>
+  </div>
+  <div class="row">
+    <div class="meta"><div class="meta-name">H4 / 20px 600</div><div class="meta-spec">--text-lg fw-semibold</div></div>
+    <div class="specimen" style="font-size:20px;font-weight:600;line-height:1.35">Misión y Proyecto Educativo</div>
+  </div>
+  <div class="row">
+    <div class="meta"><div class="meta-name">Label / 10px 700 UC</div><div class="meta-spec">--text-xs fw-bold ls-wider</div></div>
+    <div class="specimen" style="font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#757575">Estado del Programa · Facultad de Ingeniería</div>
+  </div>
+</body>
+</html>

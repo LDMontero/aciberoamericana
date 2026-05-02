@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Montserrat', sans-serif; background: #fafafa; padding: 20px; }
+.section-label { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9e9e9e; margin-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 2px 2px 0 rgba(0,0,0,.14),0 3px 1px -2px rgba(0,0,0,.12),0 1px 5px 0 rgba(0,0,0,.2); }
+thead { background: #e8eaf6; }
+thead th { padding: 10px 14px; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #1a237e; text-align: left; }
+tbody tr { border-bottom: 1px solid #f0f0f0; }
+tbody tr:last-child { border-bottom: none; }
+tbody tr:hover { background: #f5f5f5; }
+tbody td { padding: 10px 14px; font-size: 12px; color: #424242; vertical-align: middle; }
+.chip { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 9999px; font-size: 11px; font-weight: 600; }
+.chip-completado  { background: #43a047; color: #fff; }
+.chip-progreso    { background: #fb8c00; color: #fff; }
+.chip-pendiente   { background: #e0e0e0; color: #757575; }
+.chip-no-iniciado { background: #b0bec5; color: #fff; }
+.action-btns { display: flex; gap: 4px; }
+.icon-btn { width: 28px; height: 28px; border: none; border-radius: 4px; display: flex; align-items: center; justify-content: center; cursor: pointer; background: transparent; color: #1a237e; transition: background .15s; }
+.icon-btn:hover { background: #e8eaf6; }
+.icon-btn .material-icons { font-size: 16px; }
+.prog-mini { height: 6px; border-radius: 9999px; background: #e0e0e0; margin-top: 3px; overflow: hidden; }
+.prog-mini-fill { height: 100%; border-radius: 9999px; }
+</style>
+</head>
+<body>
+  <div class="section-label">Tabla de Programas</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Programa</th>
+        <th>Facultad</th>
+        <th>Tipo Informe</th>
+        <th>Estado</th>
+        <th>Avance</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Ing. de Sistemas</strong></td>
+        <td>Ingeniería</td>
+        <td><span class="chip" style="background:#e8eaf6;color:#1a237e">Renovación</span></td>
+        <td><span class="chip chip-progreso">En progreso</span></td>
+        <td>
+          <div style="font-size:11px;color:#757575">78%</div>
+          <div class="prog-mini"><div class="prog-mini-fill" style="width:78%;background:#fb8c00"></div></div>
+        </td>
+        <td><div class="action-btns"><button class="icon-btn"><i class="material-icons">visibility</i></button><button class="icon-btn"><i class="material-icons">edit</i></button></div></td>
+      </tr>
+      <tr>
+        <td><strong>Psicología</strong></td>
+        <td>Ciencias Humanas</td>
+        <td><span class="chip" style="background:#e8eaf6;color:#1a237e">Acreditación</span></td>
+        <td><span class="chip chip-completado">Completado</span></td>
+        <td>
+          <div style="font-size:11px;color:#757575">92%</div>
+          <div class="prog-mini"><div class="prog-mini-fill" style="width:92%;background:#43a047"></div></div>
+        </td>
+        <td><div class="action-btns"><button class="icon-btn"><i class="material-icons">visibility</i></button><button class="icon-btn"><i class="material-icons">edit</i></button></div></td>
+      </tr>
+      <tr>
+        <td><strong>Derecho</strong></td>
+        <td>Ciencias Jurídicas</td>
+        <td><span class="chip" style="background:#e8eaf6;color:#1a237e">Autoevaluación</span></td>
+        <td><span class="chip chip-no-iniciado">No iniciado</span></td>
+        <td>
+          <div style="font-size:11px;color:#757575">0%</div>
+          <div class="prog-mini"><div class="prog-mini-fill" style="width:0%;background:#b0bec5"></div></div>
+        </td>
+        <td><div class="action-btns"><button class="icon-btn"><i class="material-icons">visibility</i></button><button class="icon-btn"><i class="material-icons">edit</i></button></div></td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
